@@ -1,0 +1,1408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604082215489O11AQ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260408221548CI18H1</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SALUD UNBROKEN</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>¿Te atreves a entrenar y superar retos escaneando?</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Samuel Sánchez Moreno</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Elaboración y exposición de WODs (Work Out of the Day) en grupos. Para ello deberán elaborar códigos QR para detallar el entrenamiento que tienen que realizar en cada uno de los ejercicios de su circuito. Cada grupo debe elegir una forma de entrenamiento (Crossfit, AMRAP, Circuit Training...)</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775679331827</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnqhkz78-zd3inf34k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CONTEXTO SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTEXTO SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONTEXTO SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CONTEXTO SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>https://canva.link/vy92h1g8fon0nis</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value>Información acerca de la justificación y el contexto de a quien va dirigida la situación de aprendizaje</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz78-zd3inf34k</odePageId>
+      <odeBlockId>20260408195132YCALKM</odeBlockId>
+      <blockName>¿A quién va dirigida la Situación de Aprendizaje?</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz78-zd3inf34k</odePageId>
+          <odeBlockId>20260408195132YCALKM</odeBlockId>
+          <odeIdeviceId>202604061707269800OX</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><figure class="exe-figure position-center" style="width: 518px; text-align: center;"><img src="{{context_path}}/content/resources/202604061707269800OX/istockphoto-1153467835-1024x1024.jpg" width="518" height="375" alt="">
+<figcaption class="figcaption"><span class="sep"> (</span><span class="custom-license">Dominio público</span><span class="sep">)</span></figcaption>
+</figure>
+<p style="text-align: justify;">Esta situación de aprendizaje está dirigida al alumnado de 3º de Educación Secundaria Obligatoria, dentro del área de Educación Física. Se trata de un grupo heterogéneo, con diferentes niveles de condición física, intereses y experiencias previas en la práctica de actividad física.</p>
+<p style="text-align: justify;">El proyecto se desarrolla en un <a href="https://canva.link/vy92h1g8fon0nis" target="_blank" id="link_1" rel="noopener">contexto</a> en el que el uso de las tecnologías digitales forma parte del día a día del alumnado. Por ello, se propone integrar herramientas como los códigos QR para fomentar un aprendizaje más dinámico, autónomo y motivador.</p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604061707269800OX","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 518px; text-align: center;\"><img src=\"{{context_path}}/content/resources/202604061707269800OX/istockphoto-1153467835-1024x1024.jpg\" width=\"518\" height=\"375\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"sep\"> (</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">Esta situación de aprendizaje está dirigida al alumnado de 3º de Educación Secundaria Obligatoria, dentro del área de Educación Física. Se trata de un grupo heterogéneo, con diferentes niveles de condición física, intereses y experiencias previas en la práctica de actividad física.</p>\n<p style=\"text-align: justify;\">El proyecto se desarrolla en un <a href=\"https://canva.link/vy92h1g8fon0nis\" target=\"_blank\" id=\"link_1\" rel=\"noopener\">contexto</a> en el que el uso de las tecnologías digitales forma parte del día a día del alumnado. Por ello, se propone integrar herramientas como los códigos QR para fomentar un aprendizaje más dinámico, autónomo y motivador.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7g-33uudgq9l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LICENCIAS Y SEGURIDAD</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LICENCIAS Y SEGURIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LICENCIAS Y SEGURIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>LICENCIAS Y SEGURIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>licencias_y_seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7g-33uudgq9l</odePageId>
+      <odeBlockId>20260408195132XPSMST</odeBlockId>
+      <blockName>IDENTIDAD DIGITAL SEGURA</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7g-33uudgq9l</odePageId>
+          <odeBlockId>20260408195132XPSMST</odeBlockId>
+          <odeIdeviceId>20260406171407130PGS</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Hoy en día, gran parte de nuestra vida ocurre en internet: usamos redes sociales, aplicaciones, juegos online y plataformas educativas. Todo lo que hacemos en ese entorno forma parte de nuestra identidad digital, es decir, la imagen que proyectamos en el mundo digital.</p>
+<p style="text-align: justify;">Tener una identidad digital no es solo tener un perfil en una red social, sino también todo lo que compartimos: fotos, comentarios, vídeos, “likes” e incluso las páginas que visitamos. Por eso, es muy importante aprender a gestionarla de forma <a href="https://canva.link/mnbcrrc9wwzqf61" target="_blank" id="link_0" rel="noopener">segura y responsable</a>.</p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260406171407130PGS","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Hoy en día, gran parte de nuestra vida ocurre en internet: usamos redes sociales, aplicaciones, juegos online y plataformas educativas. Todo lo que hacemos en ese entorno forma parte de nuestra identidad digital, es decir, la imagen que proyectamos en el mundo digital.</p>\n<p style=\"text-align: justify;\">Tener una identidad digital no es solo tener un perfil en una red social, sino también todo lo que compartimos: fotos, comentarios, vídeos, “likes” e incluso las páginas que visitamos. Por eso, es muy importante aprender a gestionarla de forma <a href=\"https://canva.link/mnbcrrc9wwzqf61\" target=\"_blank\" id=\"link_0\" rel=\"noopener\">segura y responsable</a>.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7h-62zs4hfto</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>DESCRIPCIÓN PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>descripcion_producto_final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7h-62zs4hfto</odePageId>
+      <odeBlockId>20260408195132QOVGFX</odeBlockId>
+      <blockName>Programa de entrenamiento QR</blockName>
+      <iconName>sport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7h-62zs4hfto</odePageId>
+          <odeBlockId>20260408195132QOVGFX</odeBlockId>
+          <odeIdeviceId>202604061719146048X5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Para la realización del producto final de mi Situación de Aprendizaje propondría que el alumnado utilizara códigos QR para diseñar y presentar un programa de entrenamiento orientado a la mejora de la condición física.</p>
+<p style="text-align: justify;">El objetivo de utilizar esta herramienta es que el alumnado pueda crear un circuito o programa de ejercicios en el que cada estación o ejercicio esté vinculado a un código QR. Al escanear el código con un dispositivo móvil o tablet, se accedería a información sobre el ejercicio, como una explicación, una imagen o un vídeo demostrativo. De esta forma, se fomenta el aprendizaje activo y el uso de recursos digitales.</p>
+<p style="text-align: justify;">He elegido esta herramienta por su versatilidad, ya que permite integrar diferentes tipos de contenidos digitales (vídeos, imágenes, documentos o enlaces) en una misma actividad. Además, facilita que sea el propio alumnado el que pueda explicar los ejercicios de forma clara y accesible para sus compañeros.</p>
+<p style="text-align: justify;">También considero que es una propuesta adecuada para el contexto del centro, ya que la creación de códigos QR es sencilla y se puede realizar con herramientas gratuitas disponibles en internet. Además, los códigos pueden imprimirse y colocarse en las diferentes estaciones del circuito de entrenamiento, lo que facilita su uso durante las sesiones prácticas.</p>
+<p style="text-align: justify;">Por otro lado, esta actividad se adapta bien al alumnado al que va dirigido, 3ºESO, ya que el proceso de crear y escanear códigos QR es sencillo y motivador. Al mismo tiempo, permite trabajar tanto la competencia digital como la autonomía del alumnado en el diseño de actividades físicas.</p>
+<p style="text-align: justify;"><br></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img src="{{context_path}}/content/resources/202604061719146048X5/viarami-alipay-5417253_1920.jpg" width="270" height="180" alt=""> <img src="{{context_path}}/content/resources/202604061719146048X5/congerdesign-arrow-2792681_1920.jpg" width="175" height="88" alt=""> <img src="{{context_path}}/content/resources/202604061719146048X5/istockphoto-2225838428-1024x1024.jpg" width="270" height="180" alt=""></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604061719146048X5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para la realización del producto final de mi Situación de Aprendizaje propondría que el alumnado utilizara códigos QR para diseñar y presentar un programa de entrenamiento orientado a la mejora de la condición física.</p>\n<p style=\"text-align: justify;\">El objetivo de utilizar esta herramienta es que el alumnado pueda crear un circuito o programa de ejercicios en el que cada estación o ejercicio esté vinculado a un código QR. Al escanear el código con un dispositivo móvil o tablet, se accedería a información sobre el ejercicio, como una explicación, una imagen o un vídeo demostrativo. De esta forma, se fomenta el aprendizaje activo y el uso de recursos digitales.</p>\n<p style=\"text-align: justify;\">He elegido esta herramienta por su versatilidad, ya que permite integrar diferentes tipos de contenidos digitales (vídeos, imágenes, documentos o enlaces) en una misma actividad. Además, facilita que sea el propio alumnado el que pueda explicar los ejercicios de forma clara y accesible para sus compañeros.</p>\n<p style=\"text-align: justify;\">También considero que es una propuesta adecuada para el contexto del centro, ya que la creación de códigos QR es sencilla y se puede realizar con herramientas gratuitas disponibles en internet. Además, los códigos pueden imprimirse y colocarse en las diferentes estaciones del circuito de entrenamiento, lo que facilita su uso durante las sesiones prácticas.</p>\n<p style=\"text-align: justify;\">Por otro lado, esta actividad se adapta bien al alumnado al que va dirigido, 3ºESO, ya que el proceso de crear y escanear códigos QR es sencillo y motivador. Al mismo tiempo, permite trabajar tanto la competencia digital como la autonomía del alumnado en el diseño de actividades físicas.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">             <img src=\"{{context_path}}/content/resources/202604061719146048X5/viarami-alipay-5417253_1920.jpg\" width=\"270\" height=\"180\" alt=\"\" /> <img src=\"{{context_path}}/content/resources/202604061719146048X5/congerdesign-arrow-2792681_1920.jpg\" width=\"175\" height=\"88\" alt=\"\" /> <img src=\"{{context_path}}/content/resources/202604061719146048X5/istockphoto-2225838428-1024x1024.jpg\" width=\"270\" height=\"180\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7j-jh8yq39xo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CURACIÓN DE CONTENIDO</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CURACIÓN DE CONTENIDO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>curacion_de_contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7j-jh8yq39xo</odePageId>
+      <odeBlockId>20260408195132VVGHDZ</odeBlockId>
+      <blockName>RECURSOS PARA CREAR UN PROGRAMA DE ENTRENAMIENTO</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7j-jh8yq39xo</odePageId>
+          <odeBlockId>20260408195132VVGHDZ</odeBlockId>
+          <odeIdeviceId>202604061723140136Z2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><a href="https://padlet.com/samusmoreno85/recursos-para-crear-un-programa-de-entrenamiento-con-c-digos-xfbynp3jwerokw8p" target="_blank" rel="noopener" id="link_1" title="">https://padlet.com/samusmoreno85/recursos-para-crear-un-programa-de-entrenamiento-con-c-digos-xfbynp3jwerokw8p</a></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604061723140136Z2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/samusmoreno85/recursos-para-crear-un-programa-de-entrenamiento-con-c-digos-xfbynp3jwerokw8p\" target=\"_blank\" rel=\"noopener\" id=\"link_1\" title=\"\">https://padlet.com/samusmoreno85/recursos-para-crear-un-programa-de-entrenamiento-con-c-digos-xfbynp3jwerokw8p</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7j-jh8yq39xo</odePageId>
+      <odeBlockId>20260408195132JEVFQN</odeBlockId>
+      <blockName>PLATAFORMAS UTILIZADAS</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7j-jh8yq39xo</odePageId>
+          <odeBlockId>20260408195132JEVFQN</odeBlockId>
+          <odeIdeviceId>202604061725581028OK</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><a href="https://www.symbaloo.com/shared/AAAAB92de6kAA42AShTy9Q==" target="_blank" rel="noopener" id="link_2">https://www.symbaloo.com/shared/AAAAB92de6kAA42AShTy9Q==</a></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604061725581028OK","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAB92de6kAA42AShTy9Q==\" target=\"_blank\" rel=\"noopener\" id=\"link_2\">https://www.symbaloo.com/shared/AAAAB92de6kAA42AShTy9Q==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7j-889tow2cx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LÍNEA TEMPORAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>linea_temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7j-889tow2cx</odePageId>
+      <odeBlockId>20260408195132EHADYY</odeBlockId>
+      <blockName>Actividades y tareas del proyecto</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7j-889tow2cx</odePageId>
+          <odeBlockId>20260408195132EHADYY</odeBlockId>
+          <odeIdeviceId>202604061740274889G5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><a href="https://canva.link/ehdyxr679qfngll" target="_blank" rel="noopener" id="link_5">https://canva.link/ehdyxr679qfngll</a></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604061740274889G5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/ehdyxr679qfngll\" target=\"_blank\" rel=\"noopener\" id=\"link_5\">https://canva.link/ehdyxr679qfngll</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7k-jzqlw0vn9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>guia_didactica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7k-jzqlw0vn9</odePageId>
+      <odeBlockId>20260408195132QJWCBE</odeBlockId>
+      <blockName>Criterios de evaluación asociados</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7k-jzqlw0vn9</odePageId>
+          <odeBlockId>20260408195132QJWCBE</odeBlockId>
+          <odeIdeviceId>202604061747563434OW</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p></p>
+<p><img src="{{context_path}}/content/resources/202604061747563434OW/istockphoto-1593984973-1024x1024.jpg" width="408" height="272" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p>Los <a href="https://docs.google.com/document/d/1_uzSdXW_7mc2QA9se-Kx-oYMwkj8dW0rz6xQ7cYtHM8/edit?tab=t.0" target="_blank" id="link_2" rel="noopener">criterios de evaluación</a> permiten valorar el grado de aprendizaje del alumnado a lo largo de esta situación de aprendizaje. A través de ellos se comprobará no solo la mejora de la condición física, sino también la capacidad para diseñar un programa de entrenamiento, utilizar herramientas digitales como los códigos QR y adoptar hábitos saludables.</p>
+<p>Estos criterios estarán directamente relacionados con las actividades propuestas y el producto final, garantizando una evaluación continua, formativa y adaptada a las características del grupo.</p>
+<p>Además, se tendrán en cuenta aspectos como el esfuerzo, la participación, la autonomía y el respeto hacia los demás, favoreciendo así un aprendizaje integral.</p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604061747563434OW","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p></p>\n<p><img src=\"{{context_path}}/content/resources/202604061747563434OW/istockphoto-1593984973-1024x1024.jpg\" width=\"408\" height=\"272\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Los <a href=\"https://docs.google.com/document/d/1_uzSdXW_7mc2QA9se-Kx-oYMwkj8dW0rz6xQ7cYtHM8/edit?tab=t.0\" target=\"_blank\" id=\"link_2\" rel=\"noopener\">criterios de evaluación</a> permiten valorar el grado de aprendizaje del alumnado a lo largo de esta situación de aprendizaje. A través de ellos se comprobará no solo la mejora de la condición física, sino también la capacidad para diseñar un programa de entrenamiento, utilizar herramientas digitales como los códigos QR y adoptar hábitos saludables.</p>\n<p>Estos criterios estarán directamente relacionados con las actividades propuestas y el producto final, garantizando una evaluación continua, formativa y adaptada a las características del grupo.</p>\n<p>Además, se tendrán en cuenta aspectos como el esfuerzo, la participación, la autonomía y el respeto hacia los demás, favoreciendo así un aprendizaje integral.</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7k-iagzqun9a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>instrumentos_de_evaluacion</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7k-iagzqun9a</odePageId>
+      <odeBlockId>20260408195132OXXDSE</odeBlockId>
+      <blockName>¿Qué utilizar?</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7k-iagzqun9a</odePageId>
+          <odeBlockId>20260408195132OXXDSE</odeBlockId>
+          <odeIdeviceId>20260406175325104U18</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Para esta situación de aprendizaje lo primero que debemos tener claro a la hora de evaluar es el producto final: Diseño y exposición de un programa de entrenamiento mediante códigos QR. Teniendo claro este contexto vamos a realizar una evaluación que permita recoger toda la información tanto del producto final como del proceso de aprendizaje.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260406175325104U18","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para esta situación de aprendizaje lo primero que debemos tener claro a la hora de evaluar es el producto final: Diseño y exposición de un programa de entrenamiento mediante códigos QR. Teniendo claro este contexto vamos a realizar una evaluación que permita recoger toda la información tanto del producto final como del proceso de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7l-2lavcwh06</odePageId>
+  <odeParentPageId>page-mnqhkz7k-iagzqun9a</odeParentPageId>
+  <pageName>Rúbrica analítica</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica analítica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica analítica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Rúbrica analítica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>Rubrica_analitica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7l-2lavcwh06</odePageId>
+      <odeBlockId>20260408195132BCUSNP</odeBlockId>
+      <blockName>Descripción de la Rúbrica</blockName>
+      <iconName>search</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7l-2lavcwh06</odePageId>
+          <odeBlockId>20260408195132BCUSNP</odeBlockId>
+          <odeIdeviceId>20260406175852716YEQ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;"><strong>1.1. Descripción:</strong></p>
+<p style="text-align: justify;">La rúbrica analítica se utilizará para evaluar tanto el producto final (programa de entrenamiento con QR) y su exposición oral como la práctica y la participación del alumnado en el proceso de la realización del programa de entrenamiento. Permite valorar de forma objetiva distintos criterios clave.</p>
+<p style="text-align: justify;"><strong>1.2. Momento de aplicación </strong></p>
+<p style="text-align: justify;">• Entrega del producto final</p>
+<p style="text-align: justify;">• Durante la exposición en clase</p>
+<p style="text-align: justify;"><strong>1.3. ¿Qué evalúa? </strong></p>
+<p style="text-align: justify;">• Practica y participa activamente</p>
+<p style="text-align: justify;">• Colaboración en la práctica</p>
+<p style="text-align: justify;">• Autonomía</p>
+<p style="text-align: justify;">• Adecuación al nivel</p>
+<p style="text-align: justify;">• Uso de códigos QR</p>
+<p style="text-align: justify;">• Calidad de los contenidos digitales</p>
+<p style="text-align: justify;">• Exposición oral</p>
+<p style="text-align: justify;">• Trabajo en equipo</p>
+<p style="text-align: justify;">A continuación, adjunto dos rúbricas utilizadas en el proceso de evaluación:</p>
+<p style="text-align: justify;"><img src="{{context_path}}/content/resources/20260406175852716YEQ/Rubrica_-_TRABAJO_DIARIO_CE_3_1_page-0001.jpg" width="714" height="552" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p style="text-align: justify;"><img src="{{context_path}}/content/resources/20260406175852716YEQ/Rubrica_-_Exposicion_Oral_page-0001.jpg" width="723" height="559" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p style="text-align: justify;"><strong>1.4. Obtención y análisis de datos</strong></p>
+<p style="text-align: justify;">• Media o ponderación según relevancia</p>
+<p style="text-align: justify;">• Registro de observaciones cualitativas</p>
+<p style="text-align: justify;"><strong>1.5. Uso de los datos </strong></p>
+<p style="text-align: justify;">• Detectar el nivel competencial del alumnado</p>
+<p style="text-align: justify;">• Identificar dificultades en planificación o competencia digital</p>
+<p style="text-align: justify;">• Mejorar futuras propuestas didácticas</p>
+<p style="text-align: justify;">• Ofrecer feedback individualizado y cooperativo</p>
+<p style="text-align: justify;"><strong>1.6. Variables a considerar </strong></p>
+<p style="text-align: justify;">• Diferente competencia digital</p>
+<p style="text-align: justify;">• Nervios en la exposición</p>
+<p style="text-align: justify;">• Participación desigual en grupos</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260406175852716YEQ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>1.1. Descripción:</strong></p>\n<p style=\"text-align: justify;\">La rúbrica analítica se utilizará para evaluar tanto el producto final (programa de entrenamiento con QR) y su exposición oral como la práctica y la participación del alumnado en el proceso de la realización del programa de entrenamiento. Permite valorar de forma objetiva distintos criterios clave.</p>\n<p style=\"text-align: justify;\"><strong>1.2. Momento de aplicación </strong></p>\n<p style=\"text-align: justify;\">• Entrega del producto final</p>\n<p style=\"text-align: justify;\">• Durante la exposición en clase</p>\n<p style=\"text-align: justify;\"><strong>1.3. ¿Qué evalúa? </strong></p>\n<p style=\"text-align: justify;\">• Practica y participa activamente</p>\n<p style=\"text-align: justify;\">• Colaboración en la práctica</p>\n<p style=\"text-align: justify;\">• Autonomía</p>\n<p style=\"text-align: justify;\">• Adecuación al nivel</p>\n<p style=\"text-align: justify;\">• Uso de códigos QR</p>\n<p style=\"text-align: justify;\">• Calidad de los contenidos digitales</p>\n<p style=\"text-align: justify;\">• Exposición oral</p>\n<p style=\"text-align: justify;\">• Trabajo en equipo</p>\n<p style=\"text-align: justify;\">A continuación, adjunto dos rúbricas utilizadas en el proceso de evaluación:</p>\n<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/20260406175852716YEQ/Rubrica_-_TRABAJO_DIARIO_CE_3_1_page-0001.jpg\" width=\"714\" height=\"552\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/20260406175852716YEQ/Rubrica_-_Exposicion_Oral_page-0001.jpg\" width=\"723\" height=\"559\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: justify;\"><strong>1.4. Obtención y análisis de datos</strong></p>\n<p style=\"text-align: justify;\">• Media o ponderación según relevancia</p>\n<p style=\"text-align: justify;\">• Registro de observaciones cualitativas</p>\n<p style=\"text-align: justify;\"><strong>1.5. Uso de los datos </strong></p>\n<p style=\"text-align: justify;\">• Detectar el nivel competencial del alumnado</p>\n<p style=\"text-align: justify;\">• Identificar dificultades en planificación o competencia digital</p>\n<p style=\"text-align: justify;\">• Mejorar futuras propuestas didácticas</p>\n<p style=\"text-align: justify;\">• Ofrecer feedback individualizado y cooperativo</p>\n<p style=\"text-align: justify;\"><strong>1.6. Variables a considerar </strong></p>\n<p style=\"text-align: justify;\">• Diferente competencia digital</p>\n<p style=\"text-align: justify;\">• Nervios en la exposición</p>\n<p style=\"text-align: justify;\">• Participación desigual en grupos</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7m-bqpijh2oi</odePageId>
+  <odeParentPageId>page-mnqhkz7k-iagzqun9a</odeParentPageId>
+  <pageName>Autoevaluación y Coevaluación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Autoevaluación y Coevaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Autoevaluación y Coevaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Autoevaluación y Coevaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>autoevaluacion_y_coevaluacion</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7m-bqpijh2oi</odePageId>
+      <odeBlockId>20260408195132OPZTQN</odeBlockId>
+      <blockName>Cuestionario de autoevaluación y coevaluación</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7m-bqpijh2oi</odePageId>
+          <odeBlockId>20260408195132OPZTQN</odeBlockId>
+          <odeIdeviceId>20260406181022300I16</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong><img src="{{context_path}}/content/resources/20260406181022300I16/ikruemel-survey-7046888_1920.jpg" width="409" height="273" alt="" style="display: block; margin-left: auto; margin-right: auto;"></strong></p>
+<p><strong>2.1. Descripción </strong></p>
+<p>Se utilizará un cuestionario estructurado que combinará autoevaluación (sobre el propio trabajo) y coevaluación (valoración del trabajo de otros grupos).</p>
+<p><strong> 2.2. Momento de aplicación </strong></p>
+<p>• Después de las exposiciones</p>
+<p>• Como actividad final de reflexión</p>
+<p><strong>2.3. ¿Qué evalúa?</strong></p>
+<p>• Implicación individual</p>
+<p>• Funcionamiento del grupo</p>
+<p>• Comprensión del contenido</p>
+<p>• Calidad de otros proyectos</p>
+<p>• Desarrollo de pensamiento crítico</p>
+<p><strong>2.4. Cuestionario </strong></p>
+<p><em>Parte 1: Autoevaluación (escala de 1 a 5) (1 = nada / 5 = mucho) </em></p>
+<p>1. He participado activamente en el diseño del programa.</p>
+<p>2. He comprendido cómo estructurar un entrenamiento.</p>
+<p>3. He contribuido al uso de los códigos QR.</p>
+<p>4. Me siento seguro/a explicando el trabajo realizado.</p>
+<p>5. He colaborado de forma positiva con mi grupo.</p>
+<p><em> Parte 2: Coevaluación (sobre otros grupos) </em></p>
+<p>6. El programa presentado estaba bien estructurado.</p>
+<p>7. Los códigos QR eran útiles y funcionales.</p>
+<p>8. La explicación fue clara y comprensible.</p>
+<p><em>Parte 3: Preguntas abiertas </em></p>
+<p>9. ¿Qué es lo mejor de tu trabajo?</p>
+<p>10. ¿Qué mejorarías?</p>
+<p>11. ¿Qué has aprendido en esta actividad?</p>
+<p><strong> 2.5. Obtención y análisis de datos </strong></p>
+<p>• Análisis cuantitativo: medias y tendencias</p>
+<p>• Análisis cualitativo: respuestas abiertas</p>
+<p>• Comparación entre autoevaluación, coevaluación y evaluación docente</p>
+<p><strong>2.6. Uso de los datos</strong></p>
+<p>• Detectar percepción del alumnado sobre su aprendizaje</p>
+<p>• Identificar posibles desajustes (ej. alta autoevaluación vs bajo rendimiento)</p>
+<p>• Mejorar el diseño de futuras actividades</p>
+<p>• Fomentar la reflexión y metacognición</p>
+<p><strong> 2.7. Variables que considerar </strong></p>
+<p>• Sinceridad del alumnado</p>
+<p>• Influencia del grupo en respuestas</p>
+<p>• Tendencia a evaluar positivamente a compañeros</p>
+<p>• Necesidad de explicar previamente cómo evaluar</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260406181022300I16","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><img src=\"{{context_path}}/content/resources/20260406181022300I16/ikruemel-survey-7046888_1920.jpg\" width=\"409\" height=\"273\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></strong></p>\n<p><strong>2.1. Descripción </strong></p>\n<p>Se utilizará un cuestionario estructurado que combinará autoevaluación (sobre el propio trabajo) y coevaluación (valoración del trabajo de otros grupos).</p>\n<p><strong> 2.2. Momento de aplicación </strong></p>\n<p>• Después de las exposiciones</p>\n<p>• Como actividad final de reflexión</p>\n<p><strong>2.3. ¿Qué evalúa?</strong></p>\n<p>• Implicación individual</p>\n<p>• Funcionamiento del grupo</p>\n<p>• Comprensión del contenido</p>\n<p>• Calidad de otros proyectos</p>\n<p>• Desarrollo de pensamiento crítico</p>\n<p><strong>2.4. Cuestionario </strong></p>\n<p><em>Parte 1: Autoevaluación (escala de 1 a 5) (1 = nada / 5 = mucho) </em></p>\n<p>1. He participado activamente en el diseño del programa.</p>\n<p>2. He comprendido cómo estructurar un entrenamiento.</p>\n<p>3. He contribuido al uso de los códigos QR.</p>\n<p>4. Me siento seguro/a explicando el trabajo realizado.</p>\n<p>5. He colaborado de forma positiva con mi grupo.</p>\n<p><em> Parte 2: Coevaluación (sobre otros grupos) </em></p>\n<p>6. El programa presentado estaba bien estructurado.</p>\n<p>7. Los códigos QR eran útiles y funcionales.</p>\n<p>8. La explicación fue clara y comprensible.</p>\n<p><em>Parte 3: Preguntas abiertas </em></p>\n<p>9. ¿Qué es lo mejor de tu trabajo?</p>\n<p>10. ¿Qué mejorarías?</p>\n<p>11. ¿Qué has aprendido en esta actividad?</p>\n<p><strong> 2.5. Obtención y análisis de datos </strong></p>\n<p>• Análisis cuantitativo: medias y tendencias</p>\n<p>• Análisis cualitativo: respuestas abiertas</p>\n<p>• Comparación entre autoevaluación, coevaluación y evaluación docente</p>\n<p><strong>2.6. Uso de los datos</strong></p>\n<p>• Detectar percepción del alumnado sobre su aprendizaje</p>\n<p>• Identificar posibles desajustes (ej. alta autoevaluación vs bajo rendimiento)</p>\n<p>• Mejorar el diseño de futuras actividades</p>\n<p>• Fomentar la reflexión y metacognición</p>\n<p><strong> 2.7. Variables que considerar </strong></p>\n<p>• Sinceridad del alumnado</p>\n<p>• Influencia del grupo en respuestas</p>\n<p>• Tendencia a evaluar positivamente a compañeros</p>\n<p>• Necesidad de explicar previamente cómo evaluar</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7m-9pamz7xio</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ATENCIÓN A LA DIVERSIDAD</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ATENCIÓN A LA DIVERSIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ATENCIÓN A LA DIVERSIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>ATENCIÓN A LA DIVERSIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>atencion_a_la_diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7m-9pamz7xio</odePageId>
+      <odeBlockId>20260408195132WKNNZV</odeBlockId>
+      <blockName>Atención a la diversidad (DUA)</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7m-9pamz7xio</odePageId>
+          <odeBlockId>20260408195132WKNNZV</odeBlockId>
+          <odeIdeviceId>20260406214545062Z50</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Con respecto a la atención a la diversidad se aplicarán medidas tanto de carácter general y específicas, teniendo en cuenta los diferentes ritmos de aprendizaje, niveles de condición física y necesidades del alumnado. En este sentido, se incorporan los principios del <a href="https://prodis360.org/diseno-universal-para-el-aprendizaje-y-su-aplicacion-en-el-aula-dua/?srsltid=AfmBOorGhfNKybwu86a3iZSu0olH0Y40ckZv0PTwP5IXLMyuuhWyIBKh" target="_blank" id="link_3" rel="noopener">Diseño Universal para el Aprendizaje (DUA)</a>, ofreciendo múltiples formas de acceso a la información, de participación y de expresión del aprendizaje, para que todo el alumnado pueda alcanzar los objetivos propuestos.</p>
+<p style="text-align: justify;">Además, se valorarán aspectos como el esfuerzo, la participación, la autonomía y el respeto hacia los demás, favoreciendo así un aprendizaje inclusivo y significativo.</p>
+<figure class="exe-figure position-center" style="width: 480px;"><img src="{{context_path}}/content/resources/20260406214545062Z50/istockphoto-1487057149-1024x1024_1.jpg" width="480" height="320" alt="">
+<figcaption class="figcaption"><span class="sep"> (</span><span class="custom-license">Dominio público</span><span class="sep">)</span></figcaption>
+</figure>
+<p>En la presente Situación de Aprendizaje debemos de tener en cuenta a todo nuestro alumnado independientemente de sus capacidades, para ello durante nuestras sesiones realizaremos:</p>
+<ul>
+<li>Diferentes niveles de exigencia en pruebas; opción de demostración práctica o explicación oral.</li>
+<li>Apoyo visual (vídeos QR), demostraciones prácticas, adaptación de intensidad.</li>
+<li>Plantillas guiadas, ejemplos, posibilidad de simplificar o ampliar el programa.</li>
+<li>Tutoriales paso a paso, trabajo cooperativo, distintos niveles de complejidad.</li>
+<li>Adaptación de ejercicios, ritmo individual, feedback continuo.</li>
+<li>Diferentes formas de presentación (oral, vídeo, visual), apoyo de guion.</li>
+<li>Preguntas guiadas, opción de respuesta escrita o audiovisual.<img src="{{context_path}}/content/resources/20260406214545062Z50/meycan254-feedback-8632282_1920.jpg" width="439" height="314" alt="" style="display: block; margin-left: auto; margin-right: auto;"></li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260406214545062Z50","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Con respecto a la atención a la diversidad se aplicarán medidas tanto de carácter general y específicas, teniendo en cuenta los diferentes ritmos de aprendizaje, niveles de condición física y necesidades del alumnado. En este sentido, se incorporan los principios del <a href=\"https://prodis360.org/diseno-universal-para-el-aprendizaje-y-su-aplicacion-en-el-aula-dua/?srsltid=AfmBOorGhfNKybwu86a3iZSu0olH0Y40ckZv0PTwP5IXLMyuuhWyIBKh\" target=\"_blank\" id=\"link_3\" rel=\"noopener\">Diseño Universal para el Aprendizaje (DUA)</a>, ofreciendo múltiples formas de acceso a la información, de participación y de expresión del aprendizaje, para que todo el alumnado pueda alcanzar los objetivos propuestos.</p>\n<p style=\"text-align: justify;\">Además, se valorarán aspectos como el esfuerzo, la participación, la autonomía y el respeto hacia los demás, favoreciendo así un aprendizaje inclusivo y significativo.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 480px;\"><img src=\"{{context_path}}/content/resources/20260406214545062Z50/istockphoto-1487057149-1024x1024_1.jpg\" width=\"480\" height=\"320\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"sep\"> (</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></figcaption>\n</figure>\n<p>En la presente Situación de Aprendizaje debemos de tener en cuenta a todo nuestro alumnado independientemente de sus capacidades, para ello durante nuestras sesiones realizaremos:</p>\n<ul>\n<li>Diferentes niveles de exigencia en pruebas; opción de demostración práctica o explicación oral.</li>\n<li>Apoyo visual (vídeos QR), demostraciones prácticas, adaptación de intensidad.</li>\n<li>Plantillas guiadas, ejemplos, posibilidad de simplificar o ampliar el programa.</li>\n<li>Tutoriales paso a paso, trabajo cooperativo, distintos niveles de complejidad.</li>\n<li>Adaptación de ejercicios, ritmo individual, feedback continuo.</li>\n<li>Diferentes formas de presentación (oral, vídeo, visual), apoyo de guion.</li>\n<li>Preguntas guiadas, opción de respuesta escrita o audiovisual.<img src=\"{{context_path}}/content/resources/20260406214545062Z50/meycan254-feedback-8632282_1920.jpg\" width=\"439\" height=\"314\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqhkz7n-drgoqrx9h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>creditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqhkz7n-drgoqrx9h</odePageId>
+      <odeBlockId>20260408195132VMEYML</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqhkz7n-drgoqrx9h</odePageId>
+          <odeBlockId>20260408195132VMEYML</odeBlockId>
+          <odeIdeviceId>202604071557594647Z4</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>SALUD UNBROKEN</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Elaboración y exposición de WODs (Work Out of the Day) en grupos. Para ello deberán elaborar códigos QR para detallar el entrenamiento que tienen que realizar en cada uno de los ejercicios de su circuito. Cada grupo debe elegir una forma de entrenamiento (Crossfit, AMRAP, Circuit Training...)</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>Samuel Sánchez Moreno</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td>creative commons: attribution - share alike 4.0</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
